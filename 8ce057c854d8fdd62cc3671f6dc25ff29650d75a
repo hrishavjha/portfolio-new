@@ -1,0 +1,131 @@
+.github/dependabot.yml
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 3-18,20-23
+  human 1-5,8-9,11
+.github/workflows/codeql-analysis.yml
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1,5,7,9,20,22-25,27-29
+  human 1-12,16,18-19,21,31-38,40-65,67-69,71-72
+.github/workflows/push.yml
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1,5,7-12,15-16,18-19,21,23-27,29-30,32,34-39
+  human 6,22
+README.md
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1,3-4,6-7,9,11,13-16,18-25,27,29-31,33,35-45,47,49-51
+  human 1,3,5,7-15,17,19,21,23,25-26,28,30,32,34
+---
+{
+  "attestations": [
+    {
+      "entries": [
+        {
+          "accepted_lines": 20,
+          "added_lines": 20,
+          "deleted_lines": 18,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "3-18,20-23",
+          "overridden_lines": 0
+        },
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 8,
+          "hash": "human",
+          "lines": "1-5,8-9,11",
+          "overridden_lines": 0
+        }
+      ],
+      "file": ".github/dependabot.yml"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 12,
+          "added_lines": 14,
+          "deleted_lines": 12,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1,5,7,9,20,22-25,27-29",
+          "overridden_lines": 0
+        },
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 55,
+          "hash": "human",
+          "lines": "1-12,16,18-19,21,31-38,40-65,67-69,71-72",
+          "overridden_lines": 0
+        }
+      ],
+      "file": ".github/workflows/codeql-analysis.yml"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 27,
+          "added_lines": 29,
+          "deleted_lines": 26,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1,5,7-12,15-16,18-19,21,23-27,29-30,32,34-39",
+          "overridden_lines": 0
+        },
+        {
+          "accepted_lines": 2,
+          "added_lines": 2,
+          "deleted_lines": 9,
+          "hash": "human",
+          "lines": "6,22",
+          "overridden_lines": 0
+        }
+      ],
+      "file": ".github/workflows/push.yml"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 39,
+          "added_lines": 39,
+          "deleted_lines": 38,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1,3-4,6-7,9,11,13-16,18-25,27,29-31,33,35-45,47,49-51",
+          "overridden_lines": 0
+        },
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 22,
+          "hash": "human",
+          "lines": "1,3,5,7-15,17,19,21,23,25-26,28,30,32,34",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "README.md"
+    }
+  ],
+  "base_commit_sha": "43e75707660c941086805e39f4100299b311219f",
+  "branch": "preview",
+  "commit_sha": "8ce057c854d8fdd62cc3671f6dc25ff29650d75a",
+  "commit_time": "2026-11-29T22:05:47+05:30",
+  "commit_type": "direct_commit",
+  "harness_aidlc_version": "1.4.35",
+  "prompts": {
+    "8958d802-1eb6-44bc-b2a8-90b0709ac1a3": {
+      "accepted_lines": 98,
+      "agent_id": {
+        "id": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+        "model": "claude-opus-5-5",
+        "tool": "claude"
+      },
+      "human_author": "Hrishav <hrishav.kumar@harness.io>",
+      "overriden_lines": 0,
+      "total_additions": 102,
+      "total_deletions": 94
+    },
+    "human": {
+      "accepted_lines": 2,
+      "agent_id": null,
+      "human_author": "Hrishav <hrishav.kumar@harness.io>",
+      "overriden_lines": 0,
+      "total_additions": 2,
+      "total_deletions": 94
+    }
+  },
+  "repo": "https://github.com/hrishavjha/portfolio-new",
+  "schema_version": "authorship/3.0.0"
+}
