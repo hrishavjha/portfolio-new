@@ -1,0 +1,1160 @@
+lib/hooks.ts
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-32
+components/ui/Arrow.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-18
+components/ui/CopyEmail.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-52
+components/layout/MenuOverlay.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-128
+components/motion/RevealText.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-96
+components/ui/SectionHeader.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-37
+components/ui/BackToTop.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-29
+components/layout/Navbar.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-127
+components/providers/Providers.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-21
+components/motion/ScrollReveal.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-65
+components/motion/Preloader.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-107
+components/ui/Logo.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-30
+components/providers/Intro.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-74
+components/sections/Experience.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-100
+components/motion/Cursor.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-117
+components/ui/RollText.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-20
+app/page.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-44
+components/ui/LocalTime.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-31
+components/sections/Work.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-176
+lib/logo.ts
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-14
+components/sections/About.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-55
+lib/motion.ts
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-9
+app/globals.css
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-253
+components/sections/Hero.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-175
+content/site.ts
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-180
+app/layout.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-98
+app/not-found.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-38
+lib/cn.ts
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-4
+components/motion/RoleTicker.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-69
+components/motion/Marquee.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-98
+components/motion/Magnetic.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-46
+components/ui/HashLink.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-29
+components/sections/Contact.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-89
+components/sections/Toolkit.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-16
+components/HomePage/Home.module.scss
+  human 1-190
+lib/SEO.jsx
+  human 1-79
+_includes/Navbar.module.scss
+  human 1-67
+_includes/Button.module.scss
+  human 1-20
+pages/_app.js
+  human 1-30
+_includes/Navbar.jsx
+  human 1-89
+pages/about/index.jsx
+  human 1-13
+components/HomePage/Hero.jsx
+  human 1-58
+public/home/skills/django.svg
+  human 1-5
+public/home/skills/node.svg
+  human 1-11
+_layouts/Container.module.scss
+  human 1-38
+styles/globals.css
+  human 1-49
+components/HomePage/Projects.jsx
+  human 1-84
+_includes/Navbar.data.js
+  human 1-12
+public/home/bg.svg
+  human 1-2
+public/home/skills/next.svg
+  human 1-3
+components/HomePage/Skills.jsx
+  human 1-93
+_includes/Texts.jsx
+  human 1-45
+public/home/skills/gatsby.svg
+  human 1-3
+components/About/Hero.jsx
+  human 1-41
+public/footer/git.svg
+  human 1-3
+_includes/Footer.module.scss
+  human 1-15
+styles/_variables.scss
+  human 1-3
+public/home/skills/figma.svg
+  human 1-14
+_layouts/Container.jsx
+  human 1-35
+public/navbar/logo.svg
+  human 1-5
+public/home/skills/js.svg
+  human 1-4
+pages/index.js
+  human 1-17
+public/home/skills/sass.svg
+  human 1-10
+_includes/Footer.jsx
+  human 1-68
+_includes/Texts.module.scss
+  human 1-34
+_includes/Button.jsx
+  human 1-18
+components/About/About.module.scss
+  human 1-48
+pages/api/hello.js
+  human 1-5
+public/footer/insta.svg
+  human 1-3
+public/home/skills/react.svg
+  human 1-6
+public/home/skills/xd.svg
+  human 1-4
+public/footer/fb.svg
+  human 1-3
+public/home/skills/jquery.svg
+  human 1-5
+public/home/skills/laravel.svg
+  human 1-10
+styles/_breakpoints.scss
+  human 1-35
+---
+{
+  "attestations": [
+    {
+      "entries": [
+        {
+          "accepted_lines": 32,
+          "added_lines": 32,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-32",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "lib/hooks.ts"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 18,
+          "added_lines": 18,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-18",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/ui/Arrow.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 52,
+          "added_lines": 52,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-52",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/ui/CopyEmail.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 128,
+          "added_lines": 128,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-128",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/layout/MenuOverlay.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 96,
+          "added_lines": 96,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-96",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/motion/RevealText.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 37,
+          "added_lines": 37,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-37",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/ui/SectionHeader.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 29,
+          "added_lines": 29,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-29",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/ui/BackToTop.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 127,
+          "added_lines": 127,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-127",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/layout/Navbar.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 21,
+          "added_lines": 21,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-21",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/providers/Providers.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 65,
+          "added_lines": 65,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-65",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/motion/ScrollReveal.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 107,
+          "added_lines": 107,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-107",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/motion/Preloader.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 30,
+          "added_lines": 30,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-30",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/ui/Logo.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 74,
+          "added_lines": 74,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-74",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/providers/Intro.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 100,
+          "added_lines": 100,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-100",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/sections/Experience.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 117,
+          "added_lines": 117,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-117",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/motion/Cursor.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 20,
+          "added_lines": 20,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-20",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/ui/RollText.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 44,
+          "added_lines": 44,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-44",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "app/page.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 31,
+          "added_lines": 31,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-31",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/ui/LocalTime.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 176,
+          "added_lines": 176,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-176",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/sections/Work.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 14,
+          "added_lines": 14,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-14",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "lib/logo.ts"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 55,
+          "added_lines": 55,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-55",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/sections/About.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 9,
+          "added_lines": 9,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-9",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "lib/motion.ts"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 253,
+          "added_lines": 253,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-253",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "app/globals.css"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 175,
+          "added_lines": 175,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-175",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/sections/Hero.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 180,
+          "added_lines": 180,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-180",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "content/site.ts"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 98,
+          "added_lines": 98,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-98",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "app/layout.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 38,
+          "added_lines": 38,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-38",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "app/not-found.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 4,
+          "added_lines": 4,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-4",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "lib/cn.ts"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 69,
+          "added_lines": 69,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-69",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/motion/RoleTicker.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 98,
+          "added_lines": 98,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-98",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/motion/Marquee.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 46,
+          "added_lines": 46,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-46",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/motion/Magnetic.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 29,
+          "added_lines": 29,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-29",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/ui/HashLink.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 89,
+          "added_lines": 89,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-89",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/sections/Contact.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 16,
+          "added_lines": 16,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-16",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/sections/Toolkit.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 190,
+          "hash": "human",
+          "lines": "1-190",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/HomePage/Home.module.scss"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 79,
+          "hash": "human",
+          "lines": "1-79",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "lib/SEO.jsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 67,
+          "hash": "human",
+          "lines": "1-67",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "_includes/Navbar.module.scss"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 20,
+          "hash": "human",
+          "lines": "1-20",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "_includes/Button.module.scss"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 30,
+          "hash": "human",
+          "lines": "1-30",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "pages/_app.js"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 89,
+          "hash": "human",
+          "lines": "1-89",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "_includes/Navbar.jsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 13,
+          "hash": "human",
+          "lines": "1-13",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "pages/about/index.jsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 58,
+          "hash": "human",
+          "lines": "1-58",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/HomePage/Hero.jsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 5,
+          "hash": "human",
+          "lines": "1-5",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "public/home/skills/django.svg"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 11,
+          "hash": "human",
+          "lines": "1-11",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "public/home/skills/node.svg"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 38,
+          "hash": "human",
+          "lines": "1-38",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "_layouts/Container.module.scss"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 49,
+          "hash": "human",
+          "lines": "1-49",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "styles/globals.css"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 84,
+          "hash": "human",
+          "lines": "1-84",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/HomePage/Projects.jsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 12,
+          "hash": "human",
+          "lines": "1-12",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "_includes/Navbar.data.js"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 2,
+          "hash": "human",
+          "lines": "1-2",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "public/home/bg.svg"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 3,
+          "hash": "human",
+          "lines": "1-3",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "public/home/skills/next.svg"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 93,
+          "hash": "human",
+          "lines": "1-93",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/HomePage/Skills.jsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 45,
+          "hash": "human",
+          "lines": "1-45",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "_includes/Texts.jsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 3,
+          "hash": "human",
+          "lines": "1-3",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "public/home/skills/gatsby.svg"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 41,
+          "hash": "human",
+          "lines": "1-41",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/About/Hero.jsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 3,
+          "hash": "human",
+          "lines": "1-3",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "public/footer/git.svg"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 15,
+          "hash": "human",
+          "lines": "1-15",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "_includes/Footer.module.scss"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 3,
+          "hash": "human",
+          "lines": "1-3",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "styles/_variables.scss"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 14,
+          "hash": "human",
+          "lines": "1-14",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "public/home/skills/figma.svg"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 35,
+          "hash": "human",
+          "lines": "1-35",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "_layouts/Container.jsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 5,
+          "hash": "human",
+          "lines": "1-5",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "public/navbar/logo.svg"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 4,
+          "hash": "human",
+          "lines": "1-4",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "public/home/skills/js.svg"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 17,
+          "hash": "human",
+          "lines": "1-17",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "pages/index.js"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 10,
+          "hash": "human",
+          "lines": "1-10",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "public/home/skills/sass.svg"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 68,
+          "hash": "human",
+          "lines": "1-68",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "_includes/Footer.jsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 34,
+          "hash": "human",
+          "lines": "1-34",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "_includes/Texts.module.scss"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 18,
+          "hash": "human",
+          "lines": "1-18",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "_includes/Button.jsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 48,
+          "hash": "human",
+          "lines": "1-48",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "components/About/About.module.scss"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 5,
+          "hash": "human",
+          "lines": "1-5",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "pages/api/hello.js"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 3,
+          "hash": "human",
+          "lines": "1-3",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "public/footer/insta.svg"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 6,
+          "hash": "human",
+          "lines": "1-6",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "public/home/skills/react.svg"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 4,
+          "hash": "human",
+          "lines": "1-4",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "public/home/skills/xd.svg"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 3,
+          "hash": "human",
+          "lines": "1-3",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "public/footer/fb.svg"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 5,
+          "hash": "human",
+          "lines": "1-5",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "public/home/skills/jquery.svg"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 10,
+          "hash": "human",
+          "lines": "1-10",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "public/home/skills/laravel.svg"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 35,
+          "hash": "human",
+          "lines": "1-35",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "styles/_breakpoints.scss"
+    }
+  ],
+  "base_commit_sha": "d0b6202f00969c452a6cde420f0002ec709b5349",
+  "branch": "preview",
+  "commit_sha": "468ab4b1e6f3b43a80a4fa35933338250189b6fd",
+  "commit_time": "2026-11-29T22:05:31+05:30",
+  "commit_type": "direct_commit",
+  "harness_aidlc_version": "1.4.35",
+  "prompts": {
+    "8958d802-1eb6-44bc-b2a8-90b0709ac1a3": {
+      "accepted_lines": 2477,
+      "agent_id": {
+        "id": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+        "model": "claude-opus-5-5",
+        "tool": "claude"
+      },
+      "human_author": "Hrishav <hrishav.kumar@harness.io>",
+      "overriden_lines": 0,
+      "total_additions": 2477,
+      "total_deletions": 0
+    },
+    "human": {
+      "accepted_lines": 0,
+      "agent_id": null,
+      "human_author": "Hrishav <hrishav.kumar@harness.io>",
+      "overriden_lines": 0,
+      "total_additions": 0,
+      "total_deletions": 1277
+    }
+  },
+  "repo": "https://github.com/hrishavjha/portfolio-new",
+  "schema_version": "authorship/3.0.0"
+}
