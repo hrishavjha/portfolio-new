@@ -1,19 +1,39 @@
-name: push
+name: CI
 
 on:
   push:
-    branches-ignore:
-      - main
-      - develop
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  push-lint:
+  verify:
+    name: Lint, typecheck & build
     runs-on: ubuntu-latest
+    env:
+      NEXT_TELEMETRY_DISABLED: 1
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v7
 
-      - name: install dependencies
-        run: yarn install
+      # Reads the Node version pinned under "volta" in package.json.
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: package.json
+          cache: yarn
 
-      - name: eslint
+      - name: Install dependencies
+        run: yarn install --frozen-lockfile
+
+      - name: Lint
         run: yarn lint
+
+      - name: Typecheck
+        run: yarn typecheck
+
+      - name: Build
+        run: yarn build
