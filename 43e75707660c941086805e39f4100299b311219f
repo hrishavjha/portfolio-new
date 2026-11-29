@@ -1,0 +1,140 @@
+app/icon.svg
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-7
+app/robots.ts
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-10
+app/sitemap.ts
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-13
+app/apple-icon.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-38
+app/opengraph-image.tsx
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 1-147
+public/sitemap.xml
+  human 1-5
+public/robots.txt
+  human 1-9
+---
+{
+  "attestations": [
+    {
+      "entries": [
+        {
+          "accepted_lines": 7,
+          "added_lines": 7,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-7",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "app/icon.svg"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 10,
+          "added_lines": 10,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-10",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "app/robots.ts"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 13,
+          "added_lines": 13,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-13",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "app/sitemap.ts"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 38,
+          "added_lines": 38,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-38",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "app/apple-icon.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 147,
+          "added_lines": 147,
+          "deleted_lines": 0,
+          "hash": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+          "lines": "1-147",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "app/opengraph-image.tsx"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 5,
+          "hash": "human",
+          "lines": "1-5",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "public/sitemap.xml"
+    },
+    {
+      "entries": [
+        {
+          "accepted_lines": 0,
+          "added_lines": 0,
+          "deleted_lines": 9,
+          "hash": "human",
+          "lines": "1-9",
+          "overridden_lines": 0
+        }
+      ],
+      "file": "public/robots.txt"
+    }
+  ],
+  "base_commit_sha": "468ab4b1e6f3b43a80a4fa35933338250189b6fd",
+  "branch": "preview",
+  "commit_sha": "43e75707660c941086805e39f4100299b311219f",
+  "commit_time": "2026-11-29T22:05:32+05:30",
+  "commit_type": "direct_commit",
+  "harness_aidlc_version": "1.4.35",
+  "prompts": {
+    "8958d802-1eb6-44bc-b2a8-90b0709ac1a3": {
+      "accepted_lines": 215,
+      "agent_id": {
+        "id": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+        "model": "claude-opus-5-5",
+        "tool": "claude"
+      },
+      "human_author": "Hrishav <hrishav.kumar@harness.io>",
+      "overriden_lines": 0,
+      "total_additions": 215,
+      "total_deletions": 0
+    },
+    "human": {
+      "accepted_lines": 0,
+      "agent_id": null,
+      "human_author": "Hrishav <hrishav.kumar@harness.io>",
+      "overriden_lines": 0,
+      "total_additions": 0,
+      "total_deletions": 14
+    }
+  },
+  "repo": "https://github.com/hrishavjha/portfolio-new",
+  "schema_version": "authorship/3.0.0"
+}
