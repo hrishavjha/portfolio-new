@@ -1,23 +1,9 @@
-# dependencies
 node_modules/
-
-# next.js
-/.next/
-/out/
-
-# production
-/build
-
-# vercel
+.next/
+out/
+build/
 .vercel
-
 .idea/
-
-#vscode
 .vscode
-
-#sitemap
-/public/sitemap.xml
-
-#package-lock
-packagae-lock.json
+yarn.lock
+next-env.d.ts

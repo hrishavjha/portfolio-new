@@ -1,0 +1,259 @@
+@import "tailwindcss";
+@import "lenis/dist/lenis.css";
+
+/* ---------------------------------------------------------------------------
+   Design tokens
+--------------------------------------------------------------------------- */
+
+@theme {
+  --color-ink: #0a0a0a;
+  --color-ink-2: #121212;
+  --color-ink-3: #1b1b1b;
+  --color-bone: #edebe6;
+  --color-bone-2: #d9d6cf;
+  --color-muted: #8a8781;
+  --color-muted-dark: #5a5853;
+  --color-line: rgb(237 235 230 / 0.12);
+  --color-line-dark: rgb(10 10 10 / 0.14);
+  --color-accent: #ff5a1f;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1);
+
+  --breakpoint-xs: 30rem;
+  --breakpoint-3xl: 120rem;
+}
+
+@theme inline {
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-mono:
+    var(--font-geist-mono), ui-monospace, "SFMono-Regular", monospace;
+  --font-serif: var(--font-instrument-serif), ui-serif, Georgia, serif;
+}
+
+/* ---------------------------------------------------------------------------
+   Fluid type scale
+--------------------------------------------------------------------------- */
+
+@utility text-display {
+  font-size: 26vw;
+  line-height: 0.82;
+  letter-spacing: -0.06em;
+  @media (width >= 48rem) {
+    font-size: clamp(4.25rem, 20.5vw, 24rem);
+  }
+}
+
+@utility text-headline {
+  font-size: clamp(2.75rem, 8vw, 8.5rem);
+  line-height: 0.9;
+  letter-spacing: -0.045em;
+}
+
+@utility text-title {
+  font-size: clamp(2.25rem, 6vw, 6.25rem);
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+}
+
+@utility text-statement {
+  font-size: clamp(1.75rem, 4.1vw, 4.25rem);
+  line-height: 1.08;
+  letter-spacing: -0.032em;
+}
+
+@utility text-lede {
+  font-size: clamp(1.125rem, 1.6vw, 1.5rem);
+  line-height: 1.4;
+  letter-spacing: -0.012em;
+}
+
+@utility text-label {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  line-height: 1.4;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+@utility gutter {
+  padding-inline: 1.25rem;
+  @media (width >= 48rem) {
+    padding-inline: 2.5rem;
+  }
+}
+
+/* Serif italic accent used inside sans headlines. */
+@utility accent-serif {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+/* ---------------------------------------------------------------------------
+   Base
+--------------------------------------------------------------------------- */
+
+@layer base {
+  html {
+    background-color: var(--color-ink);
+    color: var(--color-bone);
+    color-scheme: dark;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: "ss01", "cv11";
+  }
+
+  body {
+    min-height: 100svh;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: var(--color-accent);
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
+    border-radius: 2px;
+  }
+
+  /* Hide the native cursor only while the custom one is active. */
+  html.has-cursor,
+  html.has-cursor * {
+    cursor: none !important;
+  }
+
+  /* Keep the page still while the intro plays. */
+  html[data-intro="play"] {
+    overflow: hidden;
+  }
+
+  /* Repeat visits and reduced-motion users skip the intro entirely. */
+  html[data-intro="skip"] [data-preloader] {
+    display: none;
+  }
+}
+
+/* Thin, unobtrusive scrollbar. */
+@supports (scrollbar-width: thin) {
+  html {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-muted-dark) transparent;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Film grain
+--------------------------------------------------------------------------- */
+
+.grain {
+  pointer-events: none;
+  position: fixed;
+  inset: -50%;
+  z-index: 60;
+  width: 200%;
+  height: 200%;
+  opacity: 0.07;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation: grain 1.2s steps(6) infinite;
+}
+
+@keyframes grain {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  20% {
+    transform: translate(-4%, 3%);
+  }
+  40% {
+    transform: translate(3%, -5%);
+  }
+  60% {
+    transform: translate(-2%, 6%);
+  }
+  80% {
+    transform: translate(5%, -2%);
+  }
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes scroll-cue {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(200%);
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Rolling text links: the label slides up and an identical copy follows.
+--------------------------------------------------------------------------- */
+
+.roll {
+  position: relative;
+  display: inline-flex;
+  overflow: hidden;
+  line-height: 1.2;
+}
+
+.roll > span {
+  display: block;
+  transition: transform 0.55s var(--ease-out-expo);
+}
+
+.roll > span + span {
+  position: absolute;
+  inset: 0;
+  transform: translateY(105%);
+}
+
+.group:hover .roll > span:first-child,
+.roll:hover > span:first-child {
+  transform: translateY(-105%);
+}
+
+.group:hover .roll > span + span,
+.roll:hover > span + span {
+  transform: translateY(0);
+}
+
+/* ---------------------------------------------------------------------------
+   Work list: dim the rows you are not hovering.
+--------------------------------------------------------------------------- */
+
+@media (hover: hover) {
+  .work-list:has(.work-row:hover) .work-row:not(:hover) {
+    opacity: 0.3;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Reduced motion: calm everything down.
+--------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .grain {
+    animation: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
