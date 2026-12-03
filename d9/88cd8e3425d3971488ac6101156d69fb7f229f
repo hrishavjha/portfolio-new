@@ -1,0 +1,55 @@
+app/opengraph-image.tsx
+  s_fbfa1c6c0fc954::t_f5a501aaf335e5 30-31
+components/sections/Process.tsx
+  s_fbfa1c6c0fc954::t_f5a501aaf335e5 15,30
+app/layout.tsx
+  s_fbfa1c6c0fc954::t_f5a501aaf335e5 36
+app/llms.txt/route.ts
+  s_fbfa1c6c0fc954::t_f5a501aaf335e5 47
+content/site.ts
+  s_fbfa1c6c0fc954::t_c1a16612fca979 3,64,66,74,83,88,93,95-96,159,164,169,174,179,181,186,191,196,201,206,220,226
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 27-28,132,134-151
+components/sections/Hero.tsx
+  s_fbfa1c6c0fc954::t_c1a16612fca979 109
+components/sections/Contact.tsx
+  s_fbfa1c6c0fc954::t_f5a501aaf335e5 39-40
+components/sections/Experience.tsx
+  s_fbfa1c6c0fc954::t_f5a501aaf335e5 13,26,40
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 46-58
+components/motion/Cursor.tsx
+  s_fbfa1c6c0fc954::t_ed3af8bc99809c 76-84,86,110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d988cd8e3425d3971488ac6101156d69fb7f229f",
+  "prompts": {
+    "fbfa1c6c0fc954fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Hrishav <hrishav.kumar@harness.io>",
+      "total_additions": 70,
+      "total_deletions": 24,
+      "accepted_lines": 0,
+      "overriden_lines": 0
+    }
+  },
+  "humans": {
+    "h_bd0d35610d4527": {
+      "author": "Hrishav <hrishav.kumar@harness.io>"
+    }
+  },
+  "sessions": {
+    "s_fbfa1c6c0fc954": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Hrishav <hrishav.kumar@harness.io>"
+    }
+  }
+}
