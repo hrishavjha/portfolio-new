@@ -12,7 +12,7 @@ export function Process() {
       aria-labelledby="process-title"
       className="gutter py-28 md:py-44"
     >
-      <SectionHeader index="03" label="Process" aside="Human × agents" />
+      <SectionHeader index="03" label="Process" aside="Human + agents" />
 
       <div className="mt-12 grid gap-14 md:mt-16 md:grid-cols-12 md:gap-6">
         <div className="md:col-span-6 lg:col-span-5">
@@ -27,7 +27,7 @@ export function Process() {
 
         <AgentSession
           lines={session}
-          title="claude · ~/portfolio"
+          title="claude ~/portfolio"
           branch="preview"
           className="self-start md:col-span-6 lg:col-span-6 lg:col-start-7"
         />

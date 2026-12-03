@@ -36,8 +36,8 @@ export function Contact() {
 
         <div>
           <p className="max-w-md text-lede text-muted-dark">
-            Have a project in mind, a role to talk about, or just want to say
-            hi? My inbox is always open.
+            Got a project, a role to discuss, or just want to say hi? Send me an
+            email.
           </p>
           <RevealText
             as="h2"

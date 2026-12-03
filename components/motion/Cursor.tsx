@@ -73,12 +73,17 @@ export function Cursor() {
   const isView = variant === "view";
 
   return (
-    <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-100">
+    // The blend lives on this wrapper: it is a stacking context, so blending on
+    // the children would only mix with each other and never with the page.
+    <div
+      aria-hidden="true"
+      className={cn(
+        "pointer-events-none fixed inset-0 z-100",
+        !isView && "mix-blend-difference"
+      )}
+    >
       <motion.div
-        className={cn(
-          "absolute top-0 left-0",
-          !isView && "mix-blend-difference"
-        )}
+        className="absolute top-0 left-0"
         style={{ x: ringX, y: ringY, opacity }}
       >
         <motion.div
@@ -102,10 +107,7 @@ export function Cursor() {
         </motion.div>
       </motion.div>
 
-      <motion.div
-        className="absolute top-0 left-0 mix-blend-difference"
-        style={{ x, y, opacity }}
-      >
+      <motion.div className="absolute top-0 left-0" style={{ x, y, opacity }}>
         <motion.div
           className="size-1.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-bone"
           animate={{ scale: isView ? 0 : 1 }}

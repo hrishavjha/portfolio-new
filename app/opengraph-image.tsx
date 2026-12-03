@@ -27,8 +27,8 @@ async function loadGoogleFont(family: string, text: string) {
 }
 
 export default async function OpengraphImage() {
-  const role = "Senior Software Engineer — ";
-  const accent = "developer";
+  const role = "Senior Software Engineer, building ";
+  const accent = "AI products";
   const meta = [
     "hrishavkumar.com",
     `Based in ${site.location}`,
