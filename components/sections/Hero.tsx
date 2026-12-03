@@ -106,7 +106,7 @@ export function Hero() {
           <span className="sr-only">Also a {roleList}.</span>
           <RoleTicker
             words={site.roles}
-            prefix="— "
+            prefix="/ "
             play={ready}
             className="justify-items-start md:justify-items-end"
           />

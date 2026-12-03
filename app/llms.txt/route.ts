@@ -44,7 +44,7 @@ function render() {
     "## Experience",
     ...site.experience.map(
       r =>
-        `- ${r.title}, [${r.company}](${r.companyUrl}) (${r.start} – ${r.end})`
+        `- ${r.title}, ${r.companyUrl ? `[${r.company}](${r.companyUrl})` : r.company} (${r.start} - ${r.end})`
     ),
     "",
     "## Work",

@@ -10,7 +10,7 @@ export function Experience() {
       aria-labelledby="experience-title"
       className="gutter py-28 md:py-44"
     >
-      <SectionHeader index="04" label="Experience" aside="Roles & craft" />
+      <SectionHeader index="04" label="Experience" aside="Roles & skills" />
 
       <div className="mt-12 grid gap-16 md:mt-16 md:grid-cols-12 md:gap-6">
         <div className="md:col-span-5">
@@ -23,8 +23,7 @@ export function Experience() {
               className="text-headline font-semibold md:text-[clamp(2.75rem,6.8vw,8.5rem)]"
             />
             <p className="mt-8 max-w-sm text-lg text-muted">
-              Front-end at heart, comfortable across the stack, and always
-              sweating the small stuff.
+              Front-end at heart, but comfortable across the whole stack.
             </p>
           </div>
         </div>
@@ -38,21 +37,25 @@ export function Experience() {
                 className="grid gap-3 border-b border-line py-8 sm:grid-cols-7 sm:items-baseline sm:gap-6"
               >
                 <p className="text-label text-muted sm:col-span-2">
-                  {role.start} — {role.end}
+                  {role.start} - {role.end}
                 </p>
                 <div className="sm:col-span-5">
                   <p className="text-3xl font-medium tracking-tight md:text-4xl">
                     {role.title}
                   </p>
-                  <a
-                    href={role.companyUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group mt-2 inline-flex items-center gap-2 text-lg text-bone-2 transition-colors hover:text-accent"
-                  >
-                    {role.company}
-                    <Arrow className="size-4 transition-transform duration-500 ease-out-expo group-hover:rotate-45" />
-                  </a>
+                  {role.companyUrl ? (
+                    <a
+                      href={role.companyUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group mt-2 inline-flex items-center gap-2 text-lg text-bone-2 transition-colors hover:text-accent"
+                    >
+                      {role.company}
+                      <Arrow className="size-4 transition-transform duration-500 ease-out-expo group-hover:rotate-45" />
+                    </a>
+                  ) : (
+                    <p className="mt-2 text-lg text-bone-2">{role.company}</p>
+                  )}
                 </div>
               </li>
             ))}

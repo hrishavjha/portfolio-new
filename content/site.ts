@@ -1,6 +1,6 @@
 /**
  * Single source of truth for every piece of copy and data on the site.
- * Edit this file to update content — components only read from here.
+ * Edit this file to update content. Components only read from here.
  */
 
 export type Social = {
@@ -24,7 +24,8 @@ export type Project = {
 export type Role = {
   title: string;
   company: string;
-  companyUrl: string;
+  /** Link the company once, on the newest role. */
+  companyUrl?: string;
   start: string;
   end: string;
 };
@@ -60,9 +61,9 @@ export const site = {
   timeZone: "Asia/Kolkata",
   timeZoneLabel: "IST",
   twitter: "@techquakie",
-  title: "Hrishav Kumar — Senior Software Engineer",
+  title: "Hrishav Kumar | Senior Software Engineer",
   description:
-    "Senior Software Engineer based in India. I build AI-native products end to end, from agent workflows to the last pixel of the interface.",
+    "Senior Software Engineer in India. I build AI products, from the agent logic behind them to the interface on top.",
   keywords: [
     "Hrishav Kumar",
     "Hrishav",
@@ -70,7 +71,7 @@ export const site = {
     "senior software engineer",
     "front-end engineer",
     "AI engineer",
-    "AI-native products",
+    "AI products",
     "agentic development",
     "Claude Code",
     "TypeScript",
@@ -79,20 +80,20 @@ export const site = {
     "India"
   ],
 
-  /** Rotating words in the hero ("— developer", "— designer", …). */
+  /** Rotating words in the hero ("/ developer", "/ designer", ...). */
   roles: ["developer", "designer", "agent builder", "gamer", "photographer"],
 
   hero: {
     tagline:
-      "I build AI-native products end to end, from agent workflows to the last pixel of the interface."
+      "I build AI products, from the agent logic behind them to the interface on top."
   },
 
   about: {
     statement:
-      "I build AI-native products and obsess over the details — the timing of a transition, the weight of a headline, the shape of a good prompt. I ship alongside AI agents every day. The speed is theirs; the taste, judgement and craft are still mine.",
+      "I build AI products and I care about the small things, like how a transition feels or how a prompt is worded. Coding agents write a lot of my first drafts these days, but the decisions are still mine.",
     paragraphs: [
-      "My love for code started back when PHP was king and HTML 4.01 set the rules of the web. Since then I’ve worked across the stack — from server-rendered pages to React micro-frontends, Java services, gRPC and GraphQL — alongside ambitious, talented people all over the world.",
-      "Today I’m a Senior Software Engineer building AI-native products, from the agent experience to the systems behind it. Away from the keyboard you’ll usually find me sketching interfaces, deep in a game, or behind a camera."
+      "I started coding back when PHP was everywhere and HTML 4.01 was the standard. Since then I've worked across the stack: server-rendered pages, React micro-frontends, Java services, gRPC and GraphQL, with some great people around the world.",
+      "These days I'm a Senior Software Engineer building AI products, from the agent experience to the services behind it. Outside of work I sketch interfaces, play games and take photos."
     ],
     interests: ["Design", "Gaming", "Photography"]
   },
@@ -128,8 +129,26 @@ export const site = {
       title: "Senior Software Engineer",
       company: "Harness",
       companyUrl: "https://www.harness.io/",
-      start: "Mar 2022",
+      start: "Apr 2026",
       end: "Present"
+    },
+    {
+      title: "Software Engineer II",
+      company: "Harness",
+      start: "May 2024",
+      end: "Apr 2026"
+    },
+    {
+      title: "Software Engineer",
+      company: "Harness",
+      start: "Apr 2022",
+      end: "May 2024"
+    },
+    {
+      title: "Software Engineer (Intern)",
+      company: "ChaosNative",
+      start: "Apr 2021",
+      end: "Mar 2022"
     }
   ] satisfies Role[],
 
@@ -137,54 +156,54 @@ export const site = {
     {
       title: "AI product engineering",
       description:
-        "LLM-powered features that hold up in production: agent experiences, chat interfaces and the services behind them, designed so people can trust what the AI is doing."
+        "LLM features that work in production: agent experiences, chat interfaces and the services behind them. People should be able to tell what the AI is doing."
     },
     {
       title: "Agentic development",
       description:
-        "A workflow built around coding agents: Claude Code and Cursor wired into tickets, docs and the browser over MCP, with plans, reviews and verification in the loop."
+        "I work with coding agents like Claude Code and Cursor, connected to tickets, docs and the browser through MCP. Plans, reviews and checks stay in the loop."
     },
     {
       title: "Front-end & interface design",
       description:
-        "Production-grade React and TypeScript, from micro-frontends and design systems to Next.js, taken from rough idea to polished UI in Figma."
+        "React and TypeScript in production, from micro-frontends and design systems to Next.js sites. I also design in Figma, so I can take a rough idea all the way to the UI."
     },
     {
       title: "Back-end & platform",
       description:
-        "Java and Go services, gRPC and GraphQL APIs, and the Docker, Kubernetes and Helm needed to ship them."
+        "Java and Go services, gRPC and GraphQL APIs, and the Docker, Kubernetes and Helm setup to ship them."
     }
   ] satisfies Capability[],
 
   process: {
-    title: "Built with _agents_, finished by _hand._",
+    title: "How I build with _agents._",
     intro:
-      "Coding agents are part of how I work every day. They move fast; I bring the context, the judgement and the taste, and every change is verified before it ships.",
+      "I use coding agents every day. They are fast, so I give them context, make the decisions, and check everything before it ships.",
     steps: [
       {
         title: "Context",
         description:
-          "Every repo carries a CLAUDE.md with the house rules. Tickets, docs and designs flow in over MCP, so agents start informed."
+          "Each repo has a CLAUDE.md with the house rules. Tickets, docs and designs reach the agent over MCP, so it doesn't start blind."
       },
       {
         title: "Plan",
         description:
-          "An agent drafts the plan; I pressure-test it until the edge cases are boring."
+          "The agent drafts a plan and I poke holes in it until the edge cases are covered."
       },
       {
         title: "Build",
         description:
-          "Agents write the first pass, often in parallel. I steer the architecture, the naming and the details that make it feel right."
+          "Agents write a first pass, sometimes several in parallel. I steer the structure, the naming and the details."
       },
       {
         title: "Verify",
         description:
-          "Types, tests and end-to-end runs, then a real browser driven over DevTools. Nothing ships on vibes."
+          "Types, tests and end-to-end runs, then I check it in a real browser over DevTools. If I haven't seen it work, it isn't done."
       },
       {
         title: "Ship",
         description:
-          "Multi-pass AI review, CI fixes and PR feedback handled in the loop. A human signs off on every merge."
+          "AI reviews the PR in a few passes, I fix CI and address feedback, and a person approves every merge."
       }
     ] satisfies ProcessStep[],
     /** A trimmed transcript from building this site. */
@@ -198,13 +217,13 @@ export const site = {
         kind: "detail",
         text: "overflow-hidden at line-height 0.9 crops the j and g"
       },
-      { kind: "tool", text: "Edit Marquee.tsx (+5 −1)" },
+      { kind: "tool", text: "Edit Marquee.tsx (+5 -1)" },
       { kind: "detail", text: "clip the x-axis only, pad the line box" },
       { kind: "tool", text: "Bash yarn lint && yarn typecheck && yarn build" },
       { kind: "detail", text: "passed" },
       { kind: "tool", text: "chrome-devtools screenshot 1440×900" },
       { kind: "detail", text: "descenders visible, no console errors" },
-      { kind: "done", text: "Ready for review · 1 file changed" }
+      { kind: "done", text: "Ready for review, 1 file changed" }
     ] satisfies SessionLine[]
   },
 
