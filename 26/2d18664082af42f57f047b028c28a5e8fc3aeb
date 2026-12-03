@@ -1,0 +1,37 @@
+components/sections/Hero.tsx
+  s_fbfa1c6c0fc954::t_c1a16612fca979 109
+components/sections/Experience.tsx
+  s_fbfa1c6c0fc954::t_f5a501aaf335e5 13,26,40
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 46-58
+app/llms.txt/route.ts
+  s_fbfa1c6c0fc954::t_f5a501aaf335e5 47
+components/motion/Cursor.tsx
+  s_fbfa1c6c0fc954::t_ed3af8bc99809c 76-84,86,110
+app/opengraph-image.tsx
+  s_fbfa1c6c0fc954::t_f5a501aaf335e5 30-31
+app/layout.tsx
+  s_fbfa1c6c0fc954::t_f5a501aaf335e5 36
+components/sections/Process.tsx
+  s_fbfa1c6c0fc954::t_f5a501aaf335e5 15,30
+content/site.ts
+  s_fbfa1c6c0fc954::t_c1a16612fca979 3,64,66,74,83,88,93,95-96,159,164,169,174,179,181,186,191,196,201,206,220,226
+  8958d802-1eb6-44bc-b2a8-90b0709ac1a3 27-28,132,134-151
+components/sections/Contact.tsx
+  s_fbfa1c6c0fc954::t_f5a501aaf335e5 39-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "262d18664082af42f57f047b028c28a5e8fc3aeb",
+  "prompts": {},
+  "sessions": {
+    "s_fbfa1c6c0fc954": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8958d802-1eb6-44bc-b2a8-90b0709ac1a3",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Hrishav <hrishav.kumar@harness.io>"
+    }
+  }
+}
